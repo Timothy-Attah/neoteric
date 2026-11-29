@@ -38,3 +38,5 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 <h2>This is Neoteric website</h2>
 <p>Neoteric is a website of great ads website</p>
+
+<a>https://github.com/Timothy-Attah/neoteric-website</a>
