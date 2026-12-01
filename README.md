@@ -1,10 +1,15 @@
 ## Neoteric Website
 
-
-
-
 <h2>This is Neoteric website</h2>
 <p>Neoteric is a website of great ads website</p>
 
 <h4>This is the github link </h4>
 <a>https://github.com/Timothy-Attah/neoteric-website</a>
+
+
+## About
+<ul>
+  <li>Building and Construction</li>
+  <li>Electrical</li>
+  <li>Painting</li>
+</ul>
