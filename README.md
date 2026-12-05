@@ -15,5 +15,12 @@
   <li>Building and materials</li>
 </ul>
 
+<ul>
+  <li>Building and Construction</li>
+  <li>Electrical</li>
+  <li>Painting</li>
+  <li>Building and materials</li>
+</ul>
+
 <h2>Neoteric is a website consultancy agent. Mostly into construction and building materials</h2>
 <h2>Contact us today</h2>
