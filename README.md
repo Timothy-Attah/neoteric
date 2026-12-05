@@ -15,6 +15,8 @@
   <li>Building and materials</li>
 </ul>
 
+## What we do
+
 <ul>
   <li>Building and Construction</li>
   <li>Electrical</li>
