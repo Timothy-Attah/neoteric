@@ -35,7 +35,7 @@
 
 <ul>
   <li>Building and Construction</li>
-  <li>Electrical</li>
+  <!-- <li>Electrical</li> -->
   <!-- <li>Painting</li> -->
   <!-- <li>Building and materials</li> -->
 </ul>
