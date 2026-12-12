@@ -6,8 +6,8 @@
 <h4>This is the github link </h4>
 <a>https://github.com/Timothy-Attah/neoteric-website</a>
 
-
 ## About
+
 <ul>
   <li>Building and Construction</li>
   <li>Electrical</li>
@@ -26,3 +26,9 @@
 
 <h2>Neoteric is a website consultancy agent. Mostly into construction and building materials</h2>
 <h2>Contact us today</h2>
+
+## Who We Are
+
+<p>
+  We are Neoteric! Future engineering consults.
+</p>
