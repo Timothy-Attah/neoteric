@@ -39,3 +39,7 @@
   <li>Painting</li>
   <li>Building and materials</li>
 </ul>
+
+## Contact Us
+<h2>Contact us today</h2>
+
