@@ -42,4 +42,6 @@
 
 ## Contact Us
 <h2>Contact us today</h2>
-
+<p>
+  We are Neoteric! Future engineering consults.
+</p>
