@@ -45,3 +45,6 @@
 <p>
   We are Neoteric! Future engineering consults.
 </p>
+<p>
+  Email: neoteric@gmail.com
+</p>
