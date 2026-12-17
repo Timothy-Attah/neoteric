@@ -42,9 +42,9 @@
 
 ## Contact Us
 <h2>Contact us today</h2>
-<p>
+<!-- <p>
   We are Neoteric! Future engineering consults.
-</p>
+</p> -->
 <!-- <p>
   Email: neoteric@gmail.com
 </p> -->
