@@ -137,4 +137,4 @@ If you find this project interesting, feel free to explore the repository and le
 
 ---
 
-<!-- **Built with Next.js, TypeScript, Tailwind CSS, Framer Motion, and GSAP.** -->
+**Built with Next.js, TypeScript, Tailwind CSS, Framer Motion, and GSAP.**
