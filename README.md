@@ -129,9 +129,9 @@ Explore the deployed website:
 
 [View Neoteric Website](https://neoteric-engineering.vercel.app)
 
-## 👨‍💻 Author
+<!-- ## 👨‍💻 Author -->
 
-Developed by **Timothy Attah**.
+<!-- Developed by **Timothy Attah**. -->
 
 If you find this project interesting, feel free to explore the repository and leave a star!
 
